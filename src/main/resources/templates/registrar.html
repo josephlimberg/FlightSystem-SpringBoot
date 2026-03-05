@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Registrar Boleto</title>
+</head>
+<body>
+
+<h2>Registrar Boleto</h2>
+
+<form th:action="@{/guardar}" th:object="${boleto}" method="post">
+
+    Codigo:
+    <input type="text" th:field="*{cod}">
+    <br><br>
+
+    Ciudad Origen:
+    <input type="text" th:field="*{ciudO}">
+    <br><br>
+
+    Ciudad Destino:
+    <input type="text" th:field="*{ciudD}">
+    <br><br>
+
+    Fecha Viaje:
+    <input type="date" th:field="*{fechaViaje}">
+    <br><br>
+
+    Hora Partida:
+    <input type="time" th:field="*{hpartida}">
+    <br><br>
+
+    Hora Llegada:
+    <input type="time" th:field="*{hllegada}">
+    <br><br>
+
+    Asiento:
+    <input type="text" th:field="*{codAsiento}">
+    <br><br>
+
+    Precio:
+    <input type="text" th:field="*{pre}">
+    <br><br>
+
+    <button type="submit">Guardar</button>
+
+</form>
+
+<br>
+<a href="/buscar">Buscar boleto</a>
+
+</body>
+</html>

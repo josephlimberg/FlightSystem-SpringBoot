@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Datos del Boleto</title>
+</head>
+<body>
+
+<h2>Datos del Boleto</h2>
+
+<div th:if="${boleto != null}">
+
+    Codigo: <span th:text="${boleto.cod}"></span><br><br>
+
+    Ciudad Origen: <span th:text="${boleto.ciudO}"></span><br><br>
+
+    Ciudad Destino: <span th:text="${boleto.ciudD}"></span><br><br>
+
+    Fecha Viaje: <span th:text="${boleto.fechaViaje}"></span><br><br>
+
+    Hora Partida: <span th:text="${boleto.hpartida}"></span><br><br>
+
+    Hora Llegada: <span th:text="${boleto.hllegada}"></span><br><br>
+
+    Asiento: <span th:text="${boleto.codAsiento}"></span><br><br>
+
+    Precio: <span th:text="${boleto.pre}"></span><br><br>
+
+</div>
+
+<div th:if="${boleto == null}">
+    Boleto no encontrado
+</div>
+
+<br>
+<a href="/">Volver</a>
+
+</body>
+</html>

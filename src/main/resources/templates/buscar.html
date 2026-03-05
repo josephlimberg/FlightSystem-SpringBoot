@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Buscar Boleto</title>
+</head>
+<body>
+
+<h2>Buscar Boleto</h2>
+
+<form th:action="@{/buscar}" method="post">
+
+    Codigo del boleto:
+    <input type="text" name="cod">
+
+    <button type="submit">Buscar</button>
+
+</form>
+
+<br>
+<a href="/">Volver</a>
+
+</body>
+</html>
